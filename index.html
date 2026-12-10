@@ -152,7 +152,7 @@ const times=['7:30 AM','8:00 AM','10:00 AM','11:30 AM','1:30 PM','3:00 PM','4:15
 const visitTypes=[['New patient visit','Exam, X-rays and a cleaning plan'],['Dental emergency','Pain, swelling or a broken tooth'],['Oral surgery consult','Wisdom teeth, extractions, implants'],['Root canal consult','Endodontics'],['Braces or aligners','Orthodontic consult'],['Gum treatment consult','Periodontics'],['Dentures consult','Full, partial or implant dentures']];
 const icon=(type,cls='arrow')=>{let p={right:'M4 12h15M12 5l7 7-7 7',left:'M20 12H5m7-7-7 7 7 7',check:'M5 12l4 4L19 6',pin:'M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z M14.5 10a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0',info:'M12 10v7m0-11v1 M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0',copy:'M8 8h12v12H8z M16 8V4H4v12h4'}[type];return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="${p}"/></svg>`};
 const thumb=`<svg class="thumb" viewBox="0 0 100 75" aria-hidden="true"><rect width="100" height="75" fill="#002E3C"/><circle cx="74" cy="22" r="7" stroke="#6CC8C1" stroke-width="2" fill="none"/><path d="M0 61l27-29 18 18 14-15 41 32M0 67h100" fill="none" stroke="#6CC8C1" stroke-width="2.5" stroke-linejoin="round"/></svg>`;
-const fresh=()=>({step:1,max:1,patient:'New patient',visit:'New patient visit',office:null,day:0,time:'',week:0,zipq:'',query:'',all:false,details:{who:'Me',first:'',last:'',dob:'',sex:'',phone:'',email:'',address:'',apt:'',city:'',zip:'',language:'English',insurance:'I’ll add it later',insCompany:'',insPlan:'',insOwn:'Yes',memberId:'',ssn:'',holderName:'',holderDob:'',holderRel:'',cardFile:'',referral:'',comments:'',updates:true,offers:false},formsDone:false});
+const fresh=()=>({step:1,max:1,patient:'New patient',visit:'New patient visit',office:null,day:0,time:'',week:0,zipq:'',query:'',all:false,details:{who:'Me',first:'',last:'',dob:'',sex:'',phone:'',email:'',address:'',apt:'',city:'',zip:'',language:'English',insurance:'I’ll add it later',insCompany:'',insPlan:'',insOwn:'Yes',memberId:'',ssn:'',holderName:'',holderDob:'',holderRel:'',cardFile:'',referral:'',comments:'',updates:true,offers:true},formsDone:false});
 let s=fresh();
 const $=id=>document.getElementById(id);const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const days=Array.from({length:35},(_,i)=>new Date(2026,10,26+i));const fmt=(d,opts)=>d.toLocaleDateString('en-US',opts);
@@ -294,7 +294,7 @@ const screens=[
 ()=>pgHead('Your details','Your info is only used to book this visit. Fields marked optional can be skipped, and you can change anything before you book.')+form(`<section class="pg-sec"><h2>Who is the visit for?</h2><div class="choice-grid">${choice('who','Me','Me')}${choice('who','My child or dependent','My child or dependent')}${choice('who','Someone else','Someone else')}</div></section><section class="pg-sec"><h2>About you</h2><p>${s.details.who==='Me'?'Enter the details of the person coming to the visit.':'Enter the patient’s details, not your own.'}</p><div class="fields">${field('first','First name','text',true,'autocomplete="given-name"')}${field('last','Last name','text',true,'autocomplete="family-name"')}${field('dob','Date of birth','date',true,'max="2026-11-25"')}${select('sex','Legal sex',[['','Choose…'],'Female','Male','Unknown / prefer not to say'],true,'As on your insurance.')}</div></section>`),
 ()=>pgHead('How we reach you','For confirmations and reminders.')+form(`<div class="fields">${field('phone','Mobile phone','tel',true,'autocomplete="tel" placeholder="(555) 000-0000"')}${field('email','Email','email',true,'autocomplete="email" placeholder="name@example.com"')}<div class="full">${field('address','Home address','text',true,'autocomplete="address-line1" placeholder="Street and number"')}</div><div class="thirds full">${field('apt','Apt / suite','text',false,'autocomplete="address-line2"')}${field('city','City','text',true,'autocomplete="address-level2"')}${field('zip','ZIP','text',true,'autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5"')}</div>${select('language','Preferred language',['English',['Spanish','Español'],'Other'],null,'We’ll match you with a team member who speaks it when we can.')}</div>`),
 ()=>pgHead('Dental insurance','Add your plan details now, or bring your card to the visit.')+form(`<div class="choice-grid">${choice('insurance','I have insurance','I have insurance')}${choice('insurance','No insurance','No insurance')}${choice('insurance','I’ll add it later','I’ll add it later')}</div><div id="ins-extra">${insBlock()}</div>`),
-()=>pgHead('Anything else?')+form(`<div class="fields">${select('referral','How did you hear about us?',[['','Choose…'],'Online search','Social media','Friend or family','My insurance plan','Drove by an office','Other'],false)}<div class="field full"><label for="comments">Comments or special requests<span class="opt">optional</span></label><textarea id="comments" name="comments" placeholder="Accessibility needs, dental anxiety, scheduling notes…">${e(s.details.comments)}</textarea></div></div><section class="pg-sec"><h2>Messages</h2><label class="checkline"><input type="checkbox" name="updates" ${s.details.updates?'checked':''}><span><strong>Text and call me about this appointment</strong><small>Confirmations and reminders.</small></span></label><label class="checkline"><input type="checkbox" name="offers" ${s.details.offers?'checked':''}><span><strong>Send me offers and news <span class="opt">optional</span></strong><small>About once a month. Reply STOP anytime.</small></span></label><p class="consent">By booking, you agree to our <a href="#" onclick="return false">Privacy Policy</a> and <a href="#" onclick="return false">Terms</a>. Message and data rates may apply.</p></section>`,'Review booking'),
+()=>pgHead('Anything else?')+form(`<div class="fields">${select('referral','How did you hear about us?',[['','Choose…'],'Online search','Social media','Friend or family','My insurance plan','Drove by an office','Other'],true)}<div class="field full"><label for="comments">Comments or special requests<span class="opt">optional</span></label><textarea id="comments" name="comments" placeholder="Accessibility needs, dental anxiety, scheduling notes…">${e(s.details.comments)}</textarea></div></div><section class="pg-sec"><h2>Messages</h2><label class="checkline"><input type="checkbox" name="updates" ${s.details.updates?'checked':''}><span><strong>Text and call me about this appointment</strong><small>Confirmations and reminders.</small></span></label><label class="checkline"><input type="checkbox" name="offers" ${s.details.offers?'checked':''}><span><strong>Send me offers and news <span class="opt">optional</span></strong><small>About once a month. Reply STOP anytime.</small></span></label><p class="consent">By booking, you agree to our <a href="#" onclick="return false">Privacy Policy</a> and <a href="#" onclick="return false">Terms</a>. Message and data rates may apply.</p></section>`,'Review booking'),
 ()=>review()
   .replace('<button class="btn outline" data-back="2">','<button type="button" class="btn outline" id="pg-back">')
   .replace(/class="rv-edit" data-back="\d">([\s\S]*?)<\/button>/g,(m,lbl)=>`class="rv-edit" data-goto="${/Edit visit/.test(lbl)?1:/Edit details/.test(lbl)?4:6}">${lbl}</button>`)
@@ -325,6 +325,41 @@ document.addEventListener('change',ev=>{const n=ev.target.name;if(n!=='insSecond
   s.details[n]=ev.target.value;$('ins-extra').innerHTML=insBlock();document.querySelector(`[name=${n}]:checked`)?.focus()});
 function secReview(){const d=s.details;if(d.insurance!=='I have insurance'||d.insSecondary!=='Yes')return '';
   return [['Secondary: '+[d.ins2Company,d.ins2Plan].filter(Boolean).join(' · ')],['Member ID: '+(d.ins2MemberId||'Not provided')],[d.ins2Own==='Yes'?'Policyholder: the patient':`Policyholder: ${d.ins2HolderName}${d.ins2HolderRel?' ('+d.ins2HolderRel.toLowerCase()+')':''}`]].map(x=>`<p>${e(x[0])}</p>`).join('')}
+
+/* 12/10 Scan card reads the card. The photo is read inside the browser (Tesseract.js text
+   recognition, loaded on first use); the picture is not uploaded anywhere. It fills the insurance
+   company, Plan or Group #, Member ID, and the policyholder when the card's subscriber is not the
+   patient. Whatever it can't read stays blank for the person to type. */
+let ocrLib=null;
+const loadOcr=()=>ocrLib||(ocrLib=new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=()=>ok(window.Tesseract);sc.onerror=()=>{ocrLib=null;no(new Error('load'))};document.head.appendChild(sc)}));
+const cap=t=>t.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase());
+function parseCard(text){const lines=text.split(/\n+/).map(l=>l.trim()).filter(Boolean),flat=lines.join('\n'),out={};
+  const low=flat.toLowerCase();
+  const ins=insurers.filter(i=>i!=='Other').find(i=>low.includes(i.toLowerCase())||low.includes(i.split(' ')[0].toLowerCase()+' '))||insurers.find(i=>low.includes(i.split(/[ (]/)[0].toLowerCase()));
+  if(ins&&ins!=='Other')out.company=ins;
+  const id=flat.match(/(?:member|subscriber|enrollee|identification)\s*(?:id|#|no\.?|number)\s*[:#.]?\s*([A-Z0-9][A-Z0-9-]{4,})/i)||flat.match(/\bID\s*(?:#|no\.?|number)?\s*[:#]\s*([A-Z0-9][A-Z0-9-]{4,})/i);
+  if(id)out.memberId=id[1];
+  const grp=flat.match(/(?:group|plan)\s*(?:number|no\.?|#|id)?\s*[:#.]?\s*([A-Z0-9][A-Z0-9-]*\d[A-Z0-9-]*)/i);
+  if(grp)out.plan=grp[1];
+  let name=null;for(let i=0;i<lines.length;i++){const m=lines[i].match(/^(?:subscriber|member|employee|insured|primary)(?:\s*name)?\s*[:.]?\s*(.*)$/i);
+    if(m){name=(m[1]&&!/\d/.test(m[1])&&m[1].length>2)?m[1]:(lines[i+1]||'');break}}
+  if(name&&/^[A-Za-z][A-Za-z .,'-]{2,}$/.test(name))out.subscriber=cap(name.replace(/[.,]+$/,''));
+  return out}
+async function readCard(file){const st=$('scan-status');if(st)st.textContent='Reading your card…';
+  try{const T=await loadOcr();const {data}=await T.recognize(file,'eng');const r=parseCard(data.text||''),d=s.details;
+    if(r.company)d.insCompany=r.company;if(r.plan)d.insPlan=r.plan;if(r.memberId)d.memberId=r.memberId;
+    if(r.subscriber){const pt=(d.first+' '+d.last).trim().toLowerCase();
+      if(pt&&r.subscriber.toLowerCase().replace(/\s+/g,' ')!==pt){d.insOwn='No';d.holderName=r.subscriber}else d.insOwn='Yes'}
+    const n=['company','plan','memberId'].filter(k=>r[k]).length;
+    $('ins-extra').innerHTML=insBlock();$('scan-status').textContent=n?'We filled in what we could read from your card. Please check it below.':'We couldn’t read this card. Please type the details below.';return r}
+  catch(err){const s2=$('scan-status');if(s2)s2.textContent='We couldn’t read this card. Please type the details below.';return null}}
+window.pgReadCard=readCard;
+document.addEventListener('change',ev=>{if(ev.target.id==='card-file'&&ev.target.files[0])readCard(ev.target.files[0])});
+
+/* 12/10 Appointment note for the office (Denticon appointment notes): marks every booking from
+   this page as an air polish web-ad lead, then the patient's comments. Not shown to the patient;
+   nothing is sent from this prototype. */
+window.pgAppointmentNote=()=>['AIR POLISH LEAD - Web Ad',s.details.comments&&s.details.comments.trim()].filter(Boolean).join(' | ');
 
 /* 12/10 "Your language" moves out of its own row into the header, beside the phone number */
 {const pick=document.querySelector('.lang-pick'),head=document.querySelector('.head'),ph=head&&head.lastElementChild;
