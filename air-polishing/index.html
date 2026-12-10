@@ -755,5 +755,5 @@ if(/^#(office-|find-office)/.test(location.hash))requestAnimationFrame(()=>$('of
 
 
 </script>
-<script>(()=>{const h=document.querySelector('header'),v=document.querySelector('.hero');if(!h||!v)return;const t=()=>h.classList.toggle('on',v.getBoundingClientRect().bottom<70);addEventListener('scroll',t,{passive:true});addEventListener('resize',t);t()})()</script></body>
+<script>(()=>{const h=document.querySelector('header'),v=document.querySelector('.hero');if(!h||!v)return;const t=()=>h.classList.toggle('on',scrollY>20);addEventListener('scroll',t,{passive:true});addEventListener('resize',t);t()})()</script></body>
 </html>
