@@ -171,7 +171,7 @@ const times=['7:30 AM','8:00 AM','10:00 AM','11:30 AM','1:30 PM','3:00 PM','4:15
 const visitTypes=[['New patient visit','Exam, X-rays and a cleaning plan'],['Dental emergency','Pain, swelling or a broken tooth'],['Oral surgery consult','Wisdom teeth, extractions, implants'],['Root canal consult','Endodontics'],['Braces or aligners','Orthodontic consult'],['Gum treatment consult','Periodontics'],['Dentures consult','Full, partial or implant dentures']];
 const icon=(type,cls='arrow')=>{let p={right:'M4 12h15M12 5l7 7-7 7',left:'M20 12H5m7-7-7 7 7 7',check:'M5 12l4 4L19 6',pin:'M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z M14.5 10a2.5 2.5 0 1 0-5 0 2.5 2.5 0 1 0 5 0',info:'M12 10v7m0-11v1 M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0',copy:'M8 8h12v12H8z M16 8V4H4v12h4'}[type];return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="${p}"/></svg>`};
 const thumb=`<svg class="thumb" viewBox="0 0 100 75" aria-hidden="true"><rect width="100" height="75" fill="#002E3C"/><circle cx="74" cy="22" r="7" stroke="#6CC8C1" stroke-width="2" fill="none"/><path d="M0 61l27-29 18 18 14-15 41 32M0 67h100" fill="none" stroke="#6CC8C1" stroke-width="2.5" stroke-linejoin="round"/></svg>`;
-const fresh=()=>({step:1,max:1,patient:'New patient',visit:'New patient visit',office:null,day:0,time:'',week:0,zipq:'',query:'',all:false,details:{who:'Me',first:'',last:'',dob:'',sex:'',phone:'',email:'',address:'',apt:'',city:'',zip:'',language:'English',insurance:'I’ll add it later',insCompany:'',insPlan:'',insOwn:'Yes',memberId:'',ssn:'',holderName:'',holderDob:'',holderRel:'',cardFile:'',referral:'',comments:'',updates:true,offers:true},formsDone:false});
+const fresh=()=>({step:1,max:1,patient:'New patient',visit:'New patient visit',office:null,day:0,time:'',week:0,zipq:'',query:'',all:false,details:{who:'Me',first:'',last:'',dob:'',sex:'',phone:'',email:'',address:'',apt:'',city:'',zip:'',language:'English',insurance:'',insCompany:'',insPlan:'',insOwn:'Yes',memberId:'',ssn:'',holderName:'',holderDob:'',holderRel:'',cardFile:'',referral:'',comments:'',updates:true,offers:true},formsDone:false});
 let s=fresh();
 const $=id=>document.getElementById(id);const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const days=Array.from({length:35},(_,i)=>new Date(2026,10,26+i));const fmt=(d,opts)=>d.toLocaleDateString('en-US',opts);
@@ -417,7 +417,9 @@ document.querySelector('.main').insertAdjacentHTML('afterbegin','<div class="pg-
 $('stage').addEventListener('click',ev=>{const p=s.page||0,r=ev.target.closest('.pg-row');
   if(!r||ev.target.tagName==='INPUT'||ev.detail===0||(p!==0&&p!==1))return;
   setTimeout(()=>{if(s.page===p)setPage(p+1)},260)});
-$('stage').addEventListener('submit',ev=>{if(ev.target.id!=='pg-form')return;if(ev.target.querySelector('[aria-invalid="true"]'))return;setPage((s.page||0)+1)});
+$('stage').addEventListener('submit',ev=>{if(ev.target.id!=='pg-form')return;if(ev.target.querySelector('[aria-invalid="true"]'))return;
+  if(s.page===6&&!s.details.insurance){$('form-error').textContent='Choose an insurance option to continue.';ev.target.querySelector('[name=insurance]')?.focus();return}
+  setPage((s.page||0)+1)});
 document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;const p=s.page||0;
   if(b.id==='pg-back'){setPage(Math.max(0,p-1));return}
   if(b.dataset.goto){setPage(+b.dataset.goto);return}
