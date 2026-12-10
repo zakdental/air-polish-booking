@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Air polishing | Zak Dental</title>
+<meta name="description" content="Air polishing at Zak Dental removes biofilm and stains with water and a fine glycine powder. The tip never touches your teeth.">
+<link rel="preload" href="assets/fonts/Inter-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<!-- DEV design test (2026-12-04): Alonso's prototype look (m3) with the words, clips, drawings and offices of
+     /air-polishing-d4gxbj7x/ copied as they are. Open placeholders (O01, O02, O04, O05) are left out. -->
+<style>@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(assets/fonts/Inter-Regular.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(assets/fonts/Inter-Medium.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(assets/fonts/Inter-SemiBold.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(assets/fonts/Inter-Bold.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(assets/fonts/Inter-ExtraBold.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:900;font-display:swap;src:url(assets/fonts/Inter-Black.woff2) format("woff2")}
+:root{--ink:#002E3C;--teal:#00878C;--mint:#6CC8C1;--orange:#F15F22;--white:#fff;--surface-radius:24px;--media-radius:18px;--section-space:88px;
+ font-family:Inter,Arial,sans-serif;color:var(--ink);font-synthesis:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;line-height:1.5}
+a{color:inherit}
+button,a{font:inherit}
+button{cursor:pointer;border:0;color:var(--ink)}
+img,video,svg{display:block;max-width:100%}
+h1,h2,h3,p{overflow-wrap:break-word}
+h2,h3{letter-spacing:-.035em;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,52px);font-weight:800}
+h3{font-size:clamp(21px,2vw,27px);font-weight:700}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.skip{position:absolute;top:6px;left:6px;transform:translateY(-200%);background:var(--ink);color:#fff;padding:12px;z-index:50}
+.skip:focus{transform:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.dark :focus-visible,.footer :focus-visible{outline-color:#fff}
+.site{max-width:1440px;margin:auto;padding:0 64px}
+/* Header */
+.head{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;min-height:76px;gap:12px}
+.logo{width:222px;max-width:100%;margin:auto}
+.local{justify-self:start;display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:650;text-decoration:none}
+.headerbook{justify-self:end;background:var(--ink);color:#fff;font-weight:700;padding:13px 24px;border-radius:100px;text-decoration:none}
+.nav{display:flex;align-items:center;justify-content:center;gap:34px;padding:14px 0 20px;font-size:14px}
+.nav a{text-decoration:none;padding:5px 0;font-weight:550;min-height:44px;display:flex;align-items:center}
+.nav a:first-child{font-weight:750;box-shadow:0 2px 0 var(--orange)}
+.nav a:hover{text-decoration:underline}
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.content{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:42px 44px;min-width:0;background:var(--mint);border-radius:30px;container-type:inline-size}
+.eyebrow{font-size:12px;font-weight:650;letter-spacing:.045em;line-height:1.5;display:flex;align-items:center;gap:10px;margin:0}
+.plus{font-size:26px;line-height:.7;font-weight:400}
+h1{font-size:min(clamp(50px,5.8vw,88px),13.4cqi);font-weight:800;line-height:.96;letter-spacing:-.035em;margin:24px 0 20px;text-transform:uppercase}
+.promise{font-size:clamp(19px,1.6vw,23px);line-height:1.3;letter-spacing:-.03em;font-weight:680;margin:0 0 8px;max-width:550px}
+.rating{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:650;margin:22px 0 0;flex-wrap:wrap}
+.star{font-size:20px;line-height:1}
+.rating-note{font-size:12px;line-height:1.4;margin:6px 0 0;max-width:46ch}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.actions a{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:15px 22px;font-size:16px;font-weight:750;border-radius:100px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.actions a.primary{background:var(--ink);color:#fff}
+.media{margin:0;min-width:0;display:flex;flex-direction:column;overflow:hidden;background:var(--ink);border-radius:30px;color:#fff}
+.trust{display:flex;gap:22px;align-items:center;justify-content:space-around;flex-wrap:wrap;padding:20px 26px;margin:22px 0 0;border-radius:18px;background:var(--ink);color:#fff;font-size:13px;font-weight:650;list-style:none}
+.trust li{display:flex;align-items:center;gap:9px}
+.trust li::before{content:none;font-size:21px;font-weight:400;color:var(--mint)}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:100px;background:var(--ink);color:#fff;font-size:16px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);text-align:center}
+.btn.outline{background:transparent;color:var(--ink)}
+.dark .btn{color:var(--ink);background:var(--mint);border-color:var(--mint)}
+.btn:hover,.headerbook:hover,.actions a:hover{filter:brightness(.94)}
+@media(prefers-reduced-motion:no-preference){.btn,.actions a,.headerbook{transition:filter .15s ease,transform .15s ease}
+.btn:active,.actions a:active{transform:translateY(1px)}}
+/* Sections */
+.section{margin-top:var(--section-space);scroll-margin-top:24px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+.section-heading>*{min-width:0}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.55;max-width:48ch;margin:14px 0 0}
+.section-heading .lead{margin:0}
+.kicker{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;margin:0 0 13px}
+.kicker::before{content:'+';font-size:23px;font-weight:400;line-height:1}
+.section-action{margin-top:28px}
+/* Services: three value cards */
+.value-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.value{padding:30px 26px;display:flex;flex-direction:column;align-items:start;gap:12px;min-width:0}
+.value:first-child{background:var(--mint);border-radius:var(--surface-radius)}
+.value:not(:first-child){border-top:2px solid var(--ink);padding-inline:20px}
+.value .mini-icon{width:52px;height:52px}
+.value .tagline{font-size:21px;font-weight:750;letter-spacing:-.02em;line-height:1.2;margin:0}
+.value p{margin:0;font-size:17px;line-height:1.55}
+.value .save{font-weight:700;font-size:14px;border-bottom:3px solid var(--orange);padding-bottom:3px}
+.value .vwrap{width:100%;margin-top:6px}
+.value video{aspect-ratio:1;object-fit:cover;border-radius:var(--media-radius);background:var(--ink)}
+.ai-label{position:absolute;left:10px;top:10px;font-size:11px;font-weight:700;padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--ink)}
+/* Steps: the dark journey band */
+.dark{background:var(--ink);color:#fff}
+.journey{border-radius:30px;padding:48px;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.5fr);gap:44px}
+.journey .section-heading{display:block;margin:0;align-self:start;position:sticky;top:24px}
+.journey h2 .accent{color:var(--mint)}
+.journey .btn{margin-top:26px}
+.journey-list{min-width:0;list-style:none;margin:0;padding:0}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr) 244px;gap:18px;align-items:center;padding:24px 0;border-top:1px solid var(--mint)}
+.step:first-child{border-top:0;padding-top:0}
+.step:last-child{padding-bottom:0}
+.step-num{font-size:clamp(48px,6vw,84px);font-weight:900;letter-spacing:-.08em;line-height:1;color:var(--orange);align-self:start}
+.step h3{font-size:24px;margin:6px 0 8px}
+.step p{margin:0;font-size:16px;line-height:1.55}
+.step-label{font-size:13px;color:var(--mint);font-weight:700}
+.step-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+.step-media{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.step-illus{background:var(--ink);border:1px solid var(--mint);padding:6px}
+.step-illus svg{width:100%;height:100%}
+/* Benefits */
+.comfort{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:52px;align-items:center}
+.comfort figure{margin:0}
+.comfort .photo{width:100%;aspect-ratio:1.04;object-fit:cover;border-radius:var(--media-radius)}
+.comfort figcaption{font-size:14px;margin-top:10px}
+.comfort-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px;margin:28px 0 0;padding:0;list-style:none}
+.comfort-item{display:flex;align-items:start;gap:12px;min-width:0}
+.comfort-item svg{width:43px;height:43px;flex:none}
+.comfort-item h3{font-size:18px;letter-spacing:-.01em;margin-bottom:5px}
+.comfort-item p{font-size:16px;line-height:1.5;margin:0}
+/* Compare table */
+.comparison-table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:17px;line-height:1.55}
+.comparison-table th,.comparison-table td{text-align:left;padding:19px 20px;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid var(--ink)}
+.comparison-table thead th{font-size:15px;background:var(--ink);color:#fff;vertical-align:middle}
+.comparison-table thead th:first-child{border-radius:14px 0 0 0;width:20%}
+.comparison-table thead th:last-child{border-radius:0 14px 0 0}
+.comparison-table tbody td:nth-child(2){background:var(--mint);font-weight:600}
+.comparison-table tbody th{font-weight:750}
+.comparison-table tbody td:last-child{font-size:16px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center;background:var(--mint);border-radius:30px;padding:48px}
+.reviews .lead{font-size:16px}
+.rv{min-width:0;display:flex;flex-direction:column;gap:22px}
+.rv-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;list-style:none;margin:0;padding:0}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;padding-right:4px}
+.quote-mark{font-size:70px;line-height:.65;font-weight:900;display:block;margin-bottom:14px}
+.rv-slide blockquote{margin:0;font-size:18px;line-height:1.6;font-weight:500}
+.rv-slide blockquote p{margin:0}
+.rv-slide cite{display:block;font-size:16px;font-style:normal;font-weight:700;margin-top:18px}
+.rv-office{font-weight:500}
+.rv-controls{display:flex;align-items:center;gap:8px;border-top:1px solid var(--ink);padding-top:16px}
+.rv-count{font-size:14px;font-weight:600;margin-left:8px}
+.rv-dots{display:flex;gap:6px;margin-left:auto}
+.rv-dot{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--ink)}
+.rv-dot.on{background:var(--ink)}
+/* FAQ */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:60px}
+.faq-list{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--ink)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:16px 0;font-size:18px;font-weight:700;cursor:pointer;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'';width:36px;height:36px;border-radius:50%;flex:none;
+ background:linear-gradient(var(--ink),var(--ink)) center/14px 2.25px no-repeat,linear-gradient(var(--ink),var(--ink)) center/2.25px 14px no-repeat,var(--mint)}
+.faq details[open] summary::after{background:linear-gradient(#fff,#fff) center/14px 2.25px no-repeat,var(--ink)}
+.faq details p{font-size:17px;line-height:1.6;margin:0 45px 20px 0;max-width:62ch}
+/* Final call to action */
+.final{background:var(--orange);border-radius:30px;padding:52px 36px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.final h2{font-size:clamp(35px,5.7vw,78px);font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.05em}
+.final p{font-size:20px;font-weight:750;line-height:1.4;margin:0}
+.final p a{text-decoration:none}
+.final .actions{justify-content:center;margin-top:0}
+.final .actions a:not(.primary){background:#fff}
+/* Footer */
+.footer{margin:16px 0 20px;border-radius:30px;background:var(--ink);color:#fff;padding:32px 40px 26px}
+.footer-top{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+.footer nav{display:flex;gap:22px;flex-wrap:wrap}
+.footer nav a{font-weight:600;font-size:15px}
+.footer .btn{background:var(--mint);color:var(--ink);border-color:var(--mint)}
+.wordmark{font-size:clamp(46px,12vw,160px);font-weight:900;letter-spacing:-.07em;line-height:.9;color:var(--mint);margin:40px 0 24px;text-transform:uppercase}
+.footer-bottom{border-top:1px solid var(--mint);padding-top:16px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+/* Clips: each plays when on screen; one switch pauses all motion */
+.vwrap{position:relative;min-width:0;display:flex}
+.vwrap video{width:100%;background:var(--ink)}
+.hero-v{flex:1 1 0;min-height:0}
+.hero-v video{height:100%;object-fit:cover}
+.vbtn{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;padding:0;z-index:30}
+.vbtn::before{content:'';width:12px;height:12px;background:linear-gradient(currentColor,currentColor) left/4px 100% no-repeat,linear-gradient(currentColor,currentColor) right/4px 100% no-repeat}
+.vbtn[data-state=paused]::before{width:0;height:0;background:none;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent currentColor;margin-left:3px}
+.vbtn:hover{background:var(--ink);color:#fff}
+.vbtn.floating{position:fixed;right:24px;bottom:24px;width:52px;height:52px;box-shadow:0 6px 18px rgba(0,46,60,.22)}
+@media(max-width:1100px){.site{padding:0 32px}
+.content{padding:32px 30px}
+.actions a{padding:13px 15px}
+.journey{padding:32px;gap:28px;grid-template-columns:minmax(0,.65fr) minmax(0,1.5fr)}
+.step{grid-template-columns:46px minmax(0,1fr) 196px;gap:12px}
+.comfort{gap:30px}
+.comfort-item{flex-direction:column}
+
+.reviews{padding:32px;gap:30px}
+.faq{gap:36px}}
+@media(max-width:760px){:root{--section-space:56px;--surface-radius:22px;--media-radius:14px}
+.site{padding:0 16px}
+.head{min-height:65px;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.local{display:none}
+.logo{width:174px;margin:0}
+.headerbook{padding:11px 16px;font-size:13px}
+.nav{gap:clamp(8px,3.3vw,20px);justify-content:space-between;flex-wrap:wrap;padding:4px 0 12px;font-size:12px}
+.hero{grid-template-columns:minmax(0,1fr);gap:12px}
+.content{padding:28px 24px;border-radius:22px}
+.media{border-radius:22px}
+.content h1{font-size:min(clamp(32px,11.8vw,72px),13.4cqi);margin:18px 0}
+.promise{font-size:20px}
+.eyebrow{font-size:11px}
+.actions{width:100%;gap:8px}
+.actions a{width:100%;min-height:48px;font-size:15px}
+.hero-v{flex:none}
+.hero-v video{height:auto;aspect-ratio:1.45}
+.trust{padding:17px;gap:14px;font-size:12px;margin-top:16px;justify-content:flex-start}
+.trust li{width:calc(50% - 9px);align-items:flex-start}
+
+.section-heading .lead{margin-top:12px}
+.value-grid{grid-template-columns:1fr;gap:22px}
+.value{padding:24px}
+.value:not(:first-child){padding:22px 0 0}
+.value p{font-size:16px}
+.journey{grid-template-columns:1fr;padding:24px;gap:30px;border-radius:22px}
+.journey .section-heading{position:static}
+.step{grid-template-columns:44px minmax(0,1fr);gap:10px 14px;align-items:start}
+.step h3{font-size:22px}
+.step-num{font-size:58px}
+.step-pair{grid-column:2;max-width:300px;margin-top:6px}
+.comfort{grid-template-columns:1fr;gap:26px}
+.comfort figure{order:2}
+.comfort-grid{gap:24px 16px}
+.comfort-item{gap:8px}
+.comparison-table,.comparison-table tbody,.comparison-table tr,.comparison-table td,.comparison-table th{display:block;width:100%}
+.comparison-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.comparison-table tbody tr{margin-bottom:22px;border-top:1px solid var(--ink)}
+.comparison-table tbody th{font-size:20px;padding:14px 0;border:0}
+.comparison-table tbody td{padding:15px;border:0}
+.comparison-table tbody td::before{display:block;content:attr(data-label);font-size:13px;font-weight:750;margin-bottom:5px}
+.comparison-table tbody td:nth-child(2){border-radius:12px 12px 0 0}
+.comparison-table tbody td:last-child{border:1px solid var(--ink);border-top:0;border-radius:0 0 12px 12px}
+
+
+.reviews{grid-template-columns:1fr;padding:26px;gap:24px;border-radius:22px}
+.rv-slide blockquote{font-size:16px}
+.rv-dots{display:none}
+.faq{grid-template-columns:1fr;gap:24px}
+.faq summary{font-size:17px}
+.faq details p{margin-right:0;font-size:16px}
+.final{border-radius:22px;padding:36px 22px}
+.final p{font-size:19px}
+.final .actions{flex-direction:column;width:100%}
+.footer{border-radius:22px;padding:24px 20px}
+.footer nav{gap:12px 18px}
+.wordmark{font-size:clamp(41px,11vw,90px);margin:30px 0 22px}
+.vbtn.floating{right:16px;bottom:16px;width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Office finder (from Alonso's design) */
+#office.office-discovery{display:block; margin-top:clamp(48px,7vw,100px);color:var(--ink)}.od-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:0 0 26px}.od-head h2{margin:8px 0 0;max-width:18ch}.od-head>p{max-width:310px;margin:0 0 4px;line-height:1.55}.od-layout{display:grid;grid-template-columns:1.04fr 1fr;gap:28px;align-items:stretch}.od-feature{background:var(--mint);border-radius:24px;padding:clamp(24px,3.3vw,44px);display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:310px}.od-feature-layout{display:flex;flex-direction:column;gap:18px}.od-office-meta{display:grid;grid-template-columns:minmax(150px,188px) minmax(0,1fr);gap:18px;align-items:start}.od-feature-copy{min-width:0;display:flex;flex-direction:column;justify-content:center}.od-office-text{min-width:0}.od-feature h3{font-size:clamp(27px,3vw,43px);font-weight:820;line-height:1.05;letter-spacing:-.045em;margin:16px 0 6px}.od-feature address{font-style:normal;font-size:17px;line-height:1.55;margin:0}.od-feature p{margin:0 0 15px;line-height:1.5}.od-office-note{font-size:15px;line-height:1.55;margin:10px 0 0}.od-status{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700}.od-status svg{width:18px;height:18px;flex-shrink:0}.od-feature .od-actions{margin-top:4px}.od-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.od-btn{border:1.5px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;color:var(--ink);font-size:14px;font-weight:700;min-height:48px;padding:12px 19px;border-radius:100px;white-space:normal;cursor:pointer;background:transparent;line-height:1.3}.od-btn.primary{background:var(--ink);color:white}.od-link{font:inherit;color:var(--ink);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px;border:0;background:transparent;padding:10px 0;cursor:pointer}.od-photo{position:relative;border-radius:18px;overflow:hidden;min-width:0;width:100%;background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,0))}.od-photo svg{display:block;width:100%;height:auto}.od-photo.dark{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,0))}.od-photo-chip{position:absolute;left:10px;top:10px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.82);color:var(--ink);border:1px solid rgba(0,46,60,.1)}.od-photo.dark .od-photo-chip{background:rgba(255,255,255,.12);color:white;border-color:rgba(255,255,255,.18)}.od-photo.thumb{max-width:188px}.od-photo.thumb svg{aspect-ratio:4/3}.od-card .od-photo{margin-bottom:8px}.od-card .od-photo svg{aspect-ratio:4/2.85}.od-rail{display:flex;flex-direction:column;min-width:0;padding:8px 0 0}.od-rail-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.od-rail-top h3{font-size:22px;margin:0;font-weight:750;letter-spacing:-.025em}.od-controls{display:flex;gap:6px;flex-shrink:0}.od-arrow{display:grid;place-items:center;background:white;border:1px solid var(--ink);border-radius:50%;width:42px;height:42px;font-size:20px;line-height:1;cursor:pointer}.od-arrow:disabled{opacity:.35;cursor:default}.od-cards{display:grid;grid-auto-columns:calc((100% - 14px)/2);grid-auto-flow:column;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;min-width:0;overscroll-behavior-x:contain}.od-cards::-webkit-scrollbar{display:none}.od-card{scroll-snap-align:start;min-width:0;display:flex;flex-direction:column;align-items:start;padding:19px 0 12px;border-top:2px solid var(--ink);gap:8px}.od-card .od-pin{width:40px;height:40px;background:var(--mint);border-radius:12px;display:grid;place-items:center;margin-bottom:6px}.od-pin svg{width:23px;height:23px}.od-card h4{font-size:20px;letter-spacing:-.025em;line-height:1.15;margin:0;font-weight:780;overflow-wrap:anywhere}.od-card p{font-size:14px;line-height:1.45;margin:0;min-height:42px}.od-card .od-link{margin-top:auto}.od-rail-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--mint);padding-top:16px}.od-count{font-size:13px}.od-zip-form{display:flex;gap:8px;flex-wrap:wrap;margin:7px 0 5px}.od-zip{font:inherit;color:var(--ink);border:1.5px solid var(--ink);border-radius:12px;background:white;min-width:0;flex:1 1 120px;min-height:52px;padding:12px 15px}.od-zip:focus-visible{outline:3px solid var(--ink);outline-offset:2px}.od-zip-label{display:block;font-size:14px;font-weight:700}.od-feedback{font-size:14px;line-height:1.5;margin-top:8px!important}.od-directory{margin-top:32px;border-top:2px solid var(--ink);padding-top:22px}.od-directory[hidden],.od-rail[hidden]{display:none}.od-directory-head{display:flex;align-items:center;justify-content:space-between;gap:15px}.od-directory-head h3{font-size:25px;margin:0}.od-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;margin-top:18px}.od-grid .od-card{padding:18px 0;border-top:1px solid var(--mint)}.od-grid .od-card .od-pin{display:none}.od-grid .od-card p{min-height:0}.od-note{font-size:13px!important;margin-top:20px;line-height:1.55}.od-search-small{margin-top:15px!important}@media(max-width:850px){.od-layout{grid-template-columns:1fr;gap:23px}.od-head{align-items:start;flex-direction:column;gap:10px}.od-head>p{max-width:500px}.od-feature{min-height:0}.od-office-meta{grid-template-columns:minmax(130px,180px) minmax(0,1fr)}.od-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.od-rail{padding-top:0}}@media(max-width:480px){.od-head{margin-bottom:19px}.od-head h2{font-size:clamp(33px,9vw,46px);max-width:13ch}.od-feature{padding:23px}.od-feature h3{font-size:33px}.od-feature address{font-size:16px}.od-office-meta{grid-template-columns:1fr;gap:14px}.od-photo.thumb{max-width:100%}.od-actions{gap:8px}.od-btn{padding:12px 14px}.od-rail-top h3{font-size:19px}.od-cards{grid-auto-columns:76%;gap:16px}.od-grid{grid-template-columns:1fr;gap:0}.od-rail-bottom{padding-top:10px}.od-directory-head h3{font-size:21px}}/* Production additions: distance line,office booking link geometry */
+.od-distance{font-size:13px;font-weight:600;margin:6px 0 0}a.od-btn{text-decoration:none}.od-photo-chip{text-transform:none;letter-spacing:.02em}/* ZIP input focus: thicken its own border to 3px (1.5px border + 1.5px inset ring) instead of an outer outline; no layout shift */
+.od-zip:focus,.od-zip:focus-visible{outline:none;box-shadow:inset 0 0 0 1.5px var(--ink)}.od-zip[aria-invalid=true]{border-color:#B3261E}.od-zip[aria-invalid=true]:focus{box-shadow:inset 0 0 0 1.5px #B3261E}.od-directory-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:20px;border-top:1px solid var(--mint);padding-top:8px}.od-directory-foot .od-note{margin-top:0}/* the office list opens downward from the button: no scroll anchoring around it */
+.od-directory,#office{overflow-anchor:none}.rv-controls .od-arrow{background:transparent}/* Signpost direction controls (directional-controls study,option 02):
+   48px circle,1.5px outline,26px icon,2.75 stroke,butt caps,mitre joins. */
+.od-arrow{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;padding:0;border:1.5px solid currentColor;border-radius:50%;background:transparent;color:var(--ink);font-size:0;transition:background-color .15s,color .15s,transform .15s}.od-arrow .sp{width:26px;height:26px;display:block;pointer-events:none}.od-arrow:not(:disabled):hover{background:var(--ink);color:var(--mint)}.od-rail .od-arrow:not(:disabled):hover{color:#fff}.od-arrow:active:not(:disabled){transform:scale(.94)}.od-arrow:disabled{opacity:.35;cursor:default}.od-arrow:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.od-controls{gap:8px}.od-link svg.go,.footer-bottom svg.go{margin-left:.3em}.primary svg.go,.btn svg.go,.headerbook svg.go,.od-btn svg.go{margin-left:.3em}@media(prefers-reduced-motion:reduce){.od-arrow{transition:none}}.od-link svg.go{margin-left:.3em}svg.go{display:inline-block;width:1em;height:1em;vertical-align:-.15em;margin-left:.4em;flex:none}.od-photo>img{display:block;width:100%;height:auto;aspect-ratio:4/2.85;object-fit:cover}.od-photo.thumb>img{aspect-ratio:4/3}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <!-- drawings:start (tools/web-drawings.js sync writes this block; do not edit by hand) -->
+  <symbol id="d-gel" viewBox="0 0 240 314">
+  <g stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none">
+      <path d="M29 183 Q29 170 43 171 Q54 176 66 171 Q80 170 80 183 L78 238 Q77 254 64 255 H45 Q32 254 31 238 Z"/>
+      <path d="M95 183 Q95 170 109 171 Q120 176 132 171 Q146 170 146 183 L144 238 Q143 254 130 255 H111 Q98 254 97 238 Z"/>
+      <path d="M161 183 Q161 170 175 171 Q186 176 198 171 Q212 170 212 183 L210 238 Q209 254 196 255 H177 Q164 254 163 238 Z"/>
+    </g>
+    <path d="M104 184 Q119 178 137 185 L136 216 Q120 224 105 217 Z" fill="#6cc8c1" stroke="none"/>
+    <path d="M38 186 Q54 181 71 186 L70 216 Q54 223 39 217 Z" fill="#6cc8c1" stroke="none"/>
+    <g transform="rotate(-24 121 185)">
+      <rect x="109" y="38" width="24" height="91" rx="11" fill="#6cc8c1"/>
+      <path d="M109 121 L101 136 V150 H141 V136 L133 121 Z" fill="#002e3c"/>
+      <path d="M101 150 H141 L145 185 Q121 194 97 185 Z" fill="#6cc8c1"/>
+      <path d="M108 157 L106 182 M121 157 V185 M134 157 L136 182" fill="none"/>
+    </g>
+  </g>
+</symbol>
+  <symbol id="d-lift" viewBox="0 0 240 314"><g fill='none' stroke='#ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M120 126 C84 100 29 112 30 160 C31 200 48 220 57 266 C61 291 81 299 94 270 L111 227 Q120 208 129 227 L146 270 C159 299 179 291 183 266 C192 220 209 200 210 160 C211 112 156 100 120 126 Z'/><path fill='#6cc8c1' stroke='none' d='M52 145 Q76 130 107 143 Q132 154 158 139 Q175 133 186 148 Q194 179 172 194 Q151 205 124 195 Q99 205 75 194 Q50 185 52 145 Z'/><circle cx='113' cy='166' r='24' fill='#002e3c' stroke='none'/><path fill='#6cc8c1' d='M19 24 L92 69 L108 88 L91 104 L76 86 L19 49 Z'/><path d='M85 95 L101 80'/><path d='M96 114 L99 123 M103 135 L107 144 M113 153 L117 162 M110 110 L117 118 M125 130 L132 138'/><path d='M155 155 A17 17 0 1 1 150 170 M144 178 L150 170 L159 175'/></g></symbol>
+  <symbol id="d-polish" viewBox="0 0 240 314"><g fill='none' stroke='#ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M120 126 C84 100 29 112 30 160 C31 200 48 220 57 266 C61 291 81 299 94 270 L111 227 Q120 208 129 227 L146 270 C159 299 179 291 183 266 C192 220 209 200 210 160 C211 112 156 100 120 126 Z'/><path fill='#6cc8c1' d='M19 24 L92 69 L108 88 L91 104 L76 86 L19 49 Z'/><path d='M85 95 L101 80'/><g fill='#6cc8c1' stroke='none'><circle cx='98' cy='113' r='3'/><circle cx='104' cy='125' r='3'/><circle cx='117' cy='124' r='3'/><circle cx='109' cy='140' r='3'/><circle cx='124' cy='139' r='3'/><circle cx='137' cy='143' r='3'/><circle cx='116' cy='155' r='3'/><circle cx='132' cy='157' r='3'/><circle cx='148' cy='159' r='3'/><animate attributeName='opacity' values='.45;1;.45' dur='.8s' repeatCount='indefinite'/></g><path stroke='#6cc8c1' d='M142 184 C167 176 180 202 165 220 C151 239 123 227 126 207 M126 207 L120 218 M126 207 L138 211'/></g></symbol>
+  <symbol id="d-rinse" viewBox="0 0 240 314"><g fill='none' stroke='#ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M120 126 C84 100 29 112 30 160 C31 200 48 220 57 266 C61 291 81 299 94 270 L111 227 Q120 208 129 227 L146 270 C159 299 179 291 183 266 C192 220 209 200 210 160 C211 112 156 100 120 126 Z'/><path fill='#6cc8c1' stroke='none' d='M53 148 Q78 137 104 149 Q136 163 171 142 L186 160 Q180 186 157 190 Q128 179 104 186 Q77 195 56 179 Z'/><path stroke-width='20' d='M85 158 Q102 151 116 163 L105 174 L87 169'/><path fill='#6cc8c1' d='M19 24 L92 69 L108 88 L91 104 L76 86 L19 49 Z'/><path d='M85 95 L101 80'/><g stroke='#6cc8c1' stroke-width='8'><path d='M101 113 L107 121 M117 133 L123 141 M91 119 L93 128 M99 141 L102 150 M114 109 L122 115 M135 126 L143 132'/><path d='M133 166 L144 171 M151 178 L162 183 M177 190 L188 196'/></g><path fill='#6cc8c1' stroke='none' d='M224 194 Q204 214 224 219 Q244 214 224 194 Z M225 232 Q205 249 225 255 Q245 249 225 232 Z M224 267 Q204 282 224 288 Q244 282 224 267 Z M225 294 Q205 307 225 312 Q245 307 225 294 Z'/></g></symbol>
+  <symbol id="d-spray" viewBox="0 0 240 314"><g fill='none' stroke='#ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M120 126 C84 100 29 112 30 160 C31 200 48 220 57 266 C61 291 81 299 94 270 L111 227 Q120 208 129 227 L146 270 C159 299 179 291 183 266 C192 220 209 200 210 160 C211 112 156 100 120 126 Z'/><path fill='#6cc8c1' d='M19 24 L92 69 L108 88 L91 104 L76 86 L19 49 Z'/><path d='M85 95 L101 80'/><g stroke='#6cc8c1'><path d='M98 113 L104 121 M111 128 L118 136 M123 143 L130 152 M88 116 L91 126 M94 137 L98 147 M104 157 L108 167 M110 109 L119 115 M130 123 L139 130 M150 139 L158 145'/><animate attributeName='opacity' values='.45;1;.45' dur='.8s' repeatCount='indefinite'/></g><path d='M143 172 C168 166 194 143 201 118 M189 122 L201 118 L203 130'/><path fill='#f15f22' stroke='none' d='M130 150 Q142 145 145 160 Q144 170 135 170 Q125 169 130 150 Z'><animateTransform attributeName='transform' type='translate' values='0 0;36 -24;52 -44' dur='2.4s' repeatCount='indefinite'/><animate attributeName='opacity' values='1;1;0' dur='2.4s' repeatCount='indefinite'/></path></g></symbol>
+  <symbol id="d-stain" viewBox="0 0 240 314"><rect width="240" height="314" rx="20" fill="#002e3c"/><g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M120 126 C84 100 29 112 30 160 C31 200 48 220 57 266 C61 291 81 299 94 270 L111 227 Q120 208 129 227 L146 270 C159 299 179 291 183 266 C192 220 209 200 210 160 C211 112 156 100 120 126 Z"/><path fill="#6cc8c1" d="M19 24 L92 69 L108 88 L91 104 L76 86 L19 49 Z"/><path d="M85 95 L101 80"/><g stroke="#6cc8c1"><path d="M99 115 L106 124 M109 132 L116 141 M87 119 L92 132 M96 142 L101 153 M119 120 L129 129"/><path d="M130 184 C167 171 196 142 207 106 M194 113 L207 106 L209 121"/></g></g><g fill="#f15f22" stroke="none"><path d="M51 158 L69 151 L79 158 L94 150 L106 157 L119 153 L127 166 L118 176 L123 188 L109 193 L98 186 L86 194 L74 185 L59 188 L54 174 Z"/><path d="M137 151 L147 143 L159 150 L156 162 L145 169 L135 161 Z"/><path d="M174 115 L185 105 L195 112 L191 126 L180 130 L172 123 Z"/><path d="M207 83 L218 75 L228 82 L223 96 L212 99 L204 91 Z"/></g></symbol>
+  <symbol id="d-tip" viewBox="0 0 240 314"><g fill='none' stroke='#ffffff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(25 15) scale(.88 .95)'><path d='M120 126 C84 100 29 112 30 160 C31 200 48 220 57 266 C61 291 81 299 94 270 L111 227 Q120 208 129 227 L146 270 C159 299 179 291 183 266 C192 220 209 200 210 160 C211 112 156 100 120 126 Z'/></g><path fill='#6cc8c1' d='M19 24 L92 69 L108 88 L91 104 L76 86 L19 49 Z'/><path d='M85 95 L101 80'/><path stroke='#6cc8c1' d='M23 109 Q23 133 44 146 M31 143 L44 146 L43 133'/><path stroke='#6cc8c1' d='M149 170 Q162 158 176 165'><animate attributeName='opacity' values='.4;1;.4' dur='2s' repeatCount='indefinite'/></path></g></symbol>
+  <symbol id="d-warm" viewBox="0 0 240 314"><g fill='none' stroke='#ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'><path d='M33 142 L51 266 Q121 299 191 266 L209 142'/><ellipse cx='121' cy='142' rx='88' ry='16'/><path fill='#6cc8c1' stroke='none' d='M44 187 Q121 207 198 187 L187 263 Q121 287 55 263 Z'/><path d='M52 189 Q121 207 190 189'/><path fill='#6cc8c1' d='M20 25 L93 70 H131 L145 88 L130 101 L118 88 H89 L20 46 Z'/><path d='M130 105 C145 121 120 139 134 157 C145 172 130 182 135 192'/><path stroke='#6cc8c1' d='M180 105 C163 91 192 78 179 62 M206 113 C190 99 217 85 205 70'/><circle cx='137' cy='157' r='4' fill='#6cc8c1' stroke='none'><animate attributeName='cy' values='112;190' dur='.9s' repeatCount='indefinite'/></circle></g></symbol>
+  <!-- drawings:end -->
+<!-- icons:start (tools/web-drawings.js sync writes this block; do not edit by hand) -->
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 L10 17.5 L19 7.5"/></g></symbol>
+  <symbol id="i-lip-care" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.5 Q6.5 10.5 9 11.5 L12 13 L15 11.5 Q17.5 10.5 21 14.5 Q17 20.5 12 20.5 Q7 20.5 3 14.5 Z M3 14.5 Q12 17 21 14.5"/><path d="M12 2 C11 3.5 10 4.5 10 5.5 A2 2 0 0 0 14 5.5 C14 4.5 13 3.5 12 2 Z"/></g></symbol>
+  <symbol id="i-powder-spray" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3 L7.5 5.5 L10.5 8.5 L8.5 10.5 L5.5 7.5 L3 6 Z"/><path d="M12 12.5 L15 15.5 M10.5 17 L12 20"/><circle cx="19" cy="12.5" r="1" fill="#002e3c" stroke="none"/><circle cx="19" cy="19" r="1" fill="#002e3c" stroke="none"/></g></symbol>
+  <symbol id="i-review-star" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 L14.5 8.5 L20.5 9.5 L16 14 L17 20.5 L12 17.5 L7 20.5 L8 14 L3.5 9.5 L9.5 8.5 Z"/></g></symbol>
+  <symbol id="i-surface-lift" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7 Q3 4 3 9.5 Q3 12 4 15 L5.5 20 Q6 22 7 19.5 L8.5 16 L10 19.5 Q11 22 11.5 20 L13 15 Q14 12 14 9.5 Q14 4 8.5 7 Z"/><path d="M6.5 11 L9.5 12 M16.5 10 L21 5.5 M16.5 5.5 H21 V10"/></g></symbol>
+  <symbol id="i-tip-gap" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3 L7.5 5.5 L10 8 L8 10 L5.5 7.5 L3 6 Z"/><path d="M15 13 Q10 10.5 10.5 15 L12 20 Q12.5 22 13.5 20 L15 17.5 L16.5 20 Q17.5 22 18 20 L19.5 15 Q20 10.5 15 13 Z"/></g></symbol>
+  <symbol id="i-warm-water" viewBox="0 0 24 24"><g fill="none" stroke="#002e3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 C6 8 3 11 3 15 A5 5 0 0 0 13 15 C13 11 10 8 8 4 Z M17 12 C14 9 20 7 17 4 M21 12 C18 9 24 7 21 4"/></g></symbol>
+  <!-- icons:end -->
+</svg>
+<div class="site" id="top">
+
+<header>
+  <div class="head">
+    <a class="local" href="tel:8339258326">Call 833-925-8326</a>
+    <a href="https://www.zakdental.com/"><img class="logo" src="assets/img/logo.svg" alt="Zak Dental" width="317" height="36"></a>
+    <a class="headerbook" href="https://zakdental.github.io/air-polish-booking/">Book online</a>
+  </div>
+  <nav class="nav" aria-label="Explore air polishing"><a href="#how">How it works</a><a href="#steps">Steps</a><a href="#office">Offices</a><a href="#questions">Questions</a></nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="content">
+      
+      <h1 id="hero-title">Air<br>polishing.</h1>
+      <p class="promise">It removes biofilm, the soft plaque on your teeth, and surface stains.</p>
+      <div class="actions">
+        <a class="primary" href="https://zakdental.github.io/air-polish-booking/">Book online</a>
+        <a href="tel:8339258326">Call 833-925-8326</a>
+      </div>
+      <p class="rating"><span class="star" aria-hidden="true">★</span><span>4.5 out of 5 · 7,588 Google reviews across 13 offices</span></p>
+      <p class="rating-note">Approximate average weighted by review count from displayed office ratings; reviews are not specific to air polishing.</p>
+    </div>
+    <figure class="media">
+      <div class="vwrap hero-v">
+        <video class="zv" src="assets/video/hero-polish.mp4" poster="assets/video/hero-polish.jpg" muted loop playsinline preload="auto" aria-label="Close view inside the mouth: the tip polishing teeth marked by a disclosing solution"></video>
+        <button class="vbtn" id="vmaster" type="button" aria-label="Pause all videos" data-state="playing"></button>
+      </div>
+    </figure>
+  </section>
+  <ul class="trust" aria-label="Air polishing at a glance">
+    <li>Removes biofilm</li><li>Removes stains</li><li>Never touches the tooth</li><li>Over 30 years of care</li>
+  </ul>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="section-heading">
+      <div><h2 id="how-title">Biofilm off.<br>Stains off.</h2></div>
+      <p class="lead">Air polishing removes biofilm, the soft plaque on your teeth, and surface stains.</p>
+    </div>
+    <div class="value-grid">
+      <article class="value">
+        <svg class="mini-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-powder-spray"/></svg>
+        <h3 class="tagline">Biofilm</h3>
+        <p>Glycine powder lifts biofilm, the soft plaque on your teeth.</p>
+        <span class="save">Glycine powder · lifts soft plaque</span>
+        <div class="vwrap"><video class="zv" src="assets/video/polish-close.mp4" poster="assets/video/polish-close.jpg" muted loop playsinline preload="none" aria-label="Polishing over a tooth, close up"></video></div>
+      </article>
+      <article class="value">
+        <svg class="mini-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-surface-lift"/></svg>
+        <h3 class="tagline">Stains</h3>
+        <p>Air polishing removes surface stains, the kind that sit on the outside of the tooth.</p>
+        <span class="save">On the tooth’s surface</span>
+        <div class="vwrap"><video class="zv" src="assets/video/veo-stain.mp4" poster="assets/video/veo-stain.jpg" muted loop playsinline preload="none" aria-label="AI illustration: a fine spray lifting everyday surface stain off a tooth, the tip held off the tooth"></video><span class="ai-label">AI illustration</span></div>
+      </article>
+      <article class="value">
+        <svg class="mini-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tip-gap"/></svg>
+        <h3 class="tagline">Tip off the tooth</h3>
+        <p>The tip stays about an eighth of an inch from your teeth. The spray does the work.</p>
+        <span class="save">About 1/8 inch away</span>
+        <div class="vwrap"><video class="zv" src="assets/video/veo-tip.mp4" poster="assets/video/veo-tip.jpg" muted loop playsinline preload="none" aria-label="AI illustration: the polishing tip held off a tooth while a fine spray does the work"></video><span class="ai-label">AI illustration</span></div>
+      </article>
+    </div>
+    <div class="section-action"><a class="btn" href="https://zakdental.github.io/air-polish-booking/">Book online</a></div>
+  </section>
+
+  <section class="section journey dark" id="steps" aria-labelledby="steps-title">
+    <div class="section-heading">
+      <h2 id="steps-title">Check. Rinse.<br><span class="accent">Polish.</span></h2>
+      <a class="btn" href="https://zakdental.github.io/air-polish-booking/">Book online</a>
+    </div>
+    <ol class="journey-list">
+      <li class="step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <div><span class="step-label">Medical history first</span><h3>Check. Then show.</h3><p>We check your medical history first. A disclosing solution shows the plaque. We show you what it found and where to brush better.</p></div>
+        <div class="step-pair">
+          <div class="step-media step-illus"><svg viewBox="0 0 240 314" aria-hidden="true"><use href="#d-gel"/></svg></div>
+          <div class="vwrap"><video class="zv step-media" src="assets/video/step-gel.mp4" poster="assets/video/step-gel.jpg" muted loop playsinline preload="none" aria-label="Close view: a small brush paints the disclosing solution onto the teeth, mouth only"></video></div>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <div><span class="step-label">Warmed water</span><h3>Rinse. Then polish.</h3><p>We rinse with water first, then polish what is still stuck.</p></div>
+        <div class="step-pair">
+          <div class="step-media step-illus"><svg viewBox="0 0 240 314" aria-hidden="true"><use href="#d-rinse"/></svg></div>
+          <div class="vwrap"><video class="zv step-media" src="assets/video/rinse-washoff.mp4" poster="assets/video/rinse-washoff.jpg" muted loop playsinline preload="none" aria-label="Water rinses the blue disclosing solution from the teeth, mouth only"></video></div>
+        </div>
+      </li>
+      <li class="step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <div><span class="step-label">Tip off the tooth</span><h3>Lift it off.</h3><p>The spray lifts biofilm and surface stains.</p></div>
+        <div class="step-pair">
+          <div class="step-media step-illus"><svg viewBox="0 0 240 314" aria-hidden="true"><use href="#d-lift"/></svg></div>
+          <div class="vwrap"><video class="zv step-media" src="assets/video/step-polish-wide.mp4" poster="assets/video/step-polish-wide.jpg" muted loop playsinline preload="none" aria-label="Close view of a polishing tip beside teeth marked blue by the disclosing solution, mouth only"></video></div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section comfort" id="explained" aria-labelledby="benefits-title">
+    <figure>
+      <img class="photo" src="assets/video/after-polish.jpg" alt="After: the same teeth after air polishing, same visit, mouth only" width="720" height="720" loading="lazy">
+      <figcaption>After air polishing, same visit.</figcaption>
+    </figure>
+    <div>
+      <h2 id="benefits-title">Your polish, explained.</h2>
+      <p class="lead">Water and a fine powder do the work.</p>
+      <ul class="comfort-grid">
+        <li class="comfort-item"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-powder-spray"/></svg><div><h3>Gentle glycine powder</h3><p>Lifts soft plaque from your teeth.</p></div></li>
+        <li class="comfort-item"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-warm-water"/></svg><div><h3>Warmed water</h3><p>The water is warmed before your polish.</p></div></li>
+        <li class="comfort-item"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tip-gap"/></svg><div><h3>Tip held away</h3><p>The spray works without the tip touching your teeth.</p></div></li>
+        <li class="comfort-item"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lip-care"/></svg><div><h3>Lip comfort</h3><p>We apply Vaseline to your lips first for comfort.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="compare" aria-labelledby="compare-title">
+    <div class="section-heading">
+      <h2 id="compare-title">What air polishing<br>removes.</h2>
+      <a class="btn" href="https://zakdental.github.io/air-polish-booking/">Book online</a>
+    </div>
+    <table class="comparison-table">
+      <thead><tr><th scope="col"><span class="sr">Topic</span></th><th scope="col">Air polishing</th><th scope="col">What to know</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Biofilm</th><td data-label="Air polishing">Removes biofilm, the soft plaque on your teeth.</td><td data-label="What to know">A disclosing solution shows the plaque.</td></tr>
+        <tr><th scope="row">Stains</th><td data-label="Air polishing">Removes surface stains.</td><td data-label="What to know">Anything polishing does not lift is left for your doctor or hygienist.</td></tr>
+        <tr><th scope="row">Your teeth</th><td data-label="Air polishing">The tip never touches your teeth.</td><td data-label="What to know">Expect a lot of water.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section aria-labelledby="office-title" class="section office-discovery" id="office">
+<div class="od-head"><div><h2 id="office-title">Your neighborhood dental home.</h2></div><p>Over 30 years of care. Find a Zak Dental office that works for you.</p></div>
+<div class="od-layout"><div class="od-feature" id="od-feature"></div><div class="od-rail" id="od-rail"><div class="od-rail-top"><h3 id="od-rail-title">Explore other offices</h3><div class="od-controls"><button aria-label="Previous offices" class="od-arrow" id="od-prev"><svg class="sp" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="translate(24 0) scale(-1 1)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button><button aria-label="Next offices" class="od-arrow" id="od-next"><svg class="sp" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button></div></div><div aria-label="Office carousel" class="od-cards" id="od-cards" tabindex="0"></div><div class="od-rail-bottom"><span aria-live="polite" class="od-count" id="od-count"></span><button aria-controls="od-directory" aria-expanded="false" class="od-link" id="od-all">See all 13 offices<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(90 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button></div></div></div>
+<div class="od-directory" hidden="" id="od-directory"><div class="od-directory-head"><h3>All Zak Dental offices</h3><button class="od-link" id="od-close">Show less<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(-90 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button></div><div class="od-grid" id="od-grid"></div><div class="od-directory-foot"><p class="od-note">Confirm appointment times when booking.</p><button class="od-link" id="od-close-end" type="button">Show less<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(-90 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button></div></div><p class="od-feedback" id="od-live" role="status"></p></section>
+
+  <section class="section reviews" aria-labelledby="reviews-title">
+    <div>
+      <h2 id="reviews-title">Zak Dental, in patients’ words.</h2>
+      <p class="lead">These reviews describe experiences at Zak Dental offices and do not describe air polishing.</p>
+    </div>
+    <div class="rv">
+      <ul class="rv-track" id="rv-track" tabindex="0" aria-label="Patient reviews of Zak Dental offices; scroll sideways">
+        <li class="rv-slide"><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>The drill-free, no anesthesia dentistry that Zak Dental offers works best for me and for my 15-year old daughter. We had dental anxiety before the visit, but the new treatment and the whole staff made our experience totally different, it was actually awesome. Our dentist is incredibly smart and didn’t waste any of our valuable time, he did what’s suitable for us who are afraid of injections and pains. Amazing experience, sure to come back after 6mos. Specials thanks to Sandra and Dr. Zama.</p></blockquote><cite>Christopher de Jesus</cite></li>
+        <li class="rv-slide"><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>I haven’t been to the dentist in a few years, and a family member went to Zak Dental in Agoura Hills, so I gave them a try. I started yesterday with a full round of x-rays, and I’m waiting about 10 days for my virtual appointment to review the results. I found my x-ray tech Christopher to be very nice and thorough. I thought the office was clean, and proper COVID protocols were followed. Check-in was easy, and Riham at the front desk was very kind.</p></blockquote><cite>Kelle R.<span class="rv-office"> · Zak Dental Office in Agoura Hills</span></cite></li>
+        <li class="rv-slide"><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>I’ve been going to Zak Dental in Agoura Hills for a few years, as it’s covered by Healthnet through Medi Cal. Everybody’s really nice, but for me the only familiar face is Chris, the x-ray tech. He’s respectful of my gag reflux &amp; is quick, friendly &amp; helpful. I haven’t yet had my virtual appt with the dentist, that will come next week. I respect their covid-related caution, but wish I could’ve scheduled my cleaning for the same time as x-rays; now I need to find another ride to go back a second time-this the 4 stars instead of 5.</p></blockquote><cite>John<span class="rv-office"> · Zak Dental Office in Agoura Hills</span></cite></li>
+        <li class="rv-slide"><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>The service I received at Zak Dental in Temecula was beyond my expectations. I was able to get an appointment on short notice for a crown that had unexpectedly fallen off. Everyone at the office, from the staff to the x-ray tech and Dr. Asadorian, was wonderful in taking care of me. I highly recommend to everyone.</p></blockquote><cite>Fuji Ogawa<span class="rv-office"> · Zak Dental Office in Temecula</span></cite></li>
+        <li class="rv-slide"><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>I really don’t know the importance of going to the dentist, since I only know about cleaning. Through a virtual appointment, Dr. Zak explains how the teeth deteriorate and how to save them, while Kenna gave detailed insurance coverage. It’s scary to have this work done, but I will be responsible for my teeth from now.</p></blockquote><cite>Robbie Litton<span class="rv-office"> · Zak Dental Office in San Diego</span></cite></li>
+      </ul>
+      <div class="rv-controls">
+        <button class="od-arrow" type="button" data-rv="prev" aria-label="Previous review"><svg class="sp" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="translate(24 0) scale(-1 1)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button>
+        <button class="od-arrow" type="button" data-rv="next" aria-label="Next review"><svg class="sp" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button>
+        <span class="rv-count" id="rv-count" aria-live="polite">1 of 5</span>
+        <span class="rv-dots" id="rv-dots" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="questions" aria-labelledby="faq-title">
+    <div><h2 id="faq-title">Air polishing<br>questions.</h2></div>
+    <div class="faq-list">
+      <details open><summary>What does air polishing do?</summary><p>Air polishing removes biofilm, the soft plaque on your teeth, and surface stains. It works with water and a fine powder.</p></details>
+      <details><summary>Who should skip it?</summary><p>Breathing problems such as asthma or bronchitis, or an allergy to the powder, mean no air polishing. We check your medical history first and ask the doctor if anything worries us.</p></details>
+      <details><summary>What powder is used?</summary><p>We use glycine, a gentle powder that lifts soft plaque from the tooth.</p></details>
+      <details><summary>What should I expect?</summary><p>You wear a bib and protective glasses. We put Vaseline on your lips first, to keep you comfortable. Expect a lot of water.</p></details>
+      <details><summary>What if polishing does not lift everything?</summary><p>Anything polishing does not lift is left for your doctor or hygienist.</p></details>
+      <details><summary>What happens afterwards?</summary><p>We floss your teeth afterwards and ask how they feel.</p></details>
+      <details><summary>Which stains does it remove?</summary><p>It removes surface stains, the kind that sit on the outside of the tooth. Our gentle glycine powder may not lift very stubborn stain; anything left is for your doctor or hygienist.</p></details>
+      <details><summary>How is the team trained?</summary><p>Our trained team learns step by step, with a trainer coaching each person.</p></details>
+    </div>
+  </section>
+
+  <section class="section final" aria-labelledby="contact-title">
+    <h2 id="contact-title">Book online.</h2>
+    <p><a href="tel:8339258326">833-925-8326</a></p>
+    <div class="actions">
+      <a class="primary" href="https://zakdental.github.io/air-polish-booking/">Book online</a>
+      <a href="tel:8339258326">Call 833-925-8326</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <nav aria-label="On this page"><a href="#how">How it works</a><a href="#steps">Steps</a><a href="#office">Offices</a><a href="#questions">Questions</a></nav>
+    <a class="btn" href="https://zakdental.github.io/air-polish-booking/">Book online</a>
+  </div>
+  <p class="wordmark" aria-hidden="true">Zak<br>Dental</p>
+  <div class="footer-bottom"><span>Quality dental care for over 30 years.</span><a href="https://www.zakdental.com/privacy-policy/">Privacy policy</a></div>
+</footer>
+</div>
+
+<script>
+(function(){
+  /* Motion: clips play only while on screen; one switch pauses every clip. Reduced motion starts paused. */
+  var vids=[].slice.call(document.querySelectorAll('video.zv'));
+  var master=document.getElementById('vmaster');
+  var paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  try{var s=sessionStorage.getItem('apPaused');if(s!==null)paused=s==='1'}catch(e){}
+  var seen=new Map();
+  function sync(v){if(!paused&&seen.get(v)){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}
+  function render(){master.dataset.state=paused?'paused':'playing';master.setAttribute('aria-label',paused?'Play all videos':'Pause all videos');vids.forEach(sync)}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){seen.set(e.target,e.isIntersecting);sync(e.target)})},{rootMargin:'120px'});
+    vids.forEach(function(v){io.observe(v)});
+    var heroFig=master.closest('.vwrap');
+    new IntersectionObserver(function(es){master.classList.toggle('floating',!es[0].isIntersecting)},{threshold:0}).observe(heroFig);
+  }else vids.forEach(function(v){seen.set(v,true)});
+  master.addEventListener('click',function(){paused=!paused;try{sessionStorage.setItem('apPaused',paused?'1':'0')}catch(e){}render()});
+  document.addEventListener('visibilitychange',function(){if(document.hidden)vids.forEach(function(v){v.pause()});else vids.forEach(sync)});
+  render();
+
+  /* Sideways lists: arrows scroll one card, the counter says where you are */
+  function rail(track,prev,next,count,dots){
+    var items=[].slice.call(track.children);
+    function step(){return items.length>1?items[1].offsetLeft-items[0].offsetLeft:track.clientWidth}
+    function update(){
+      var st=step(),first=Math.round(track.scrollLeft/st),per=Math.max(1,Math.round(track.clientWidth/st)),last=Math.min(items.length,first+per);
+      prev.disabled=track.scrollLeft<=2;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-2;
+      if(count)count.textContent=per===1?(first+1)+' of '+items.length:(first+1)+' to '+last+' of '+items.length;
+      if(dots)[].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===first)});
+    }
+    prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'})});
+    next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'})});
+    track.addEventListener('scroll',function(){clearTimeout(track._t);track._t=setTimeout(update,60)},{passive:true});
+    addEventListener('resize',update);update();
+  }
+  var rv=document.getElementById('rv-track'),dots=document.getElementById('rv-dots');
+  for(var i=0;i<rv.children.length;i++){var d=document.createElement('span');d.className='rv-dot';dots.appendChild(d)}
+  rail(rv,document.querySelector('[data-rv=prev]'),document.querySelector('[data-rv=next]'),document.getElementById('rv-count'),dots);
+})();
+</script>
+<script>
+
+/* Office finder — production version of the supplied office-preview design.
+   Office comes from, in order: the campaign link (?office=long-beach, or #office-long-beach on this preview host),
+   a ZIP the patient types, or the campaign default (Long Beach). No browser location prompt.
+   ?location=unknown (or #find-office) opens the ZIP search state. */
+(()=>{
+const BOOK='https://zakdental.github.io/air-polish-booking/?office=',OFFICE_IDS=["23502","23508","23504","340818","23505","23506","23510","23511","23503","23501","23507","23509","23513"];
+// [name, street, city line, zip, slug, booking office id, lat, lng]
+const offices=[
+ ['Agoura Hills','5029 Kanan Road','Agoura Hills, CA 91301','91301','agoura-hills','23502',34.146,-118.757],
+ ['Covina','1161 Park View Drive, Suite 100','Covina, CA 91724','91724','covina','23508',34.083,-117.866],
+ ['Downey','10501 Lakewood Blvd','Downey, CA 90241','90241','downey','23504',33.94,-118.13],
+ ['El Cajon','275 W Madison Ave, Suite B','El Cajon, CA 92020','92020','el-cajon','340818',32.795,-116.965],
+ ['Long Beach','3620 Long Beach Blvd, Suite B6','Long Beach, CA 90807','90807','long-beach','23505',33.825,-118.19],
+ ['San Diego (Kearny Mesa)','5625 Ruffin Road, Suite 200','San Diego, CA 92123','92123','kearny-mesa','23506',32.835,-117.13],
+ ['San Diego (North Park)','4167 Ohio Street','San Diego, CA 92104','92104','north-park','23510',32.752,-117.13],
+ ['Santa Barbara','331 N Milpas St, Suite 1A','Santa Barbara, CA 93103','93103','santa-barbara','23511',34.427,-119.68],
+ ['Santa Clarita','22916 Lyons Avenue, Suite 1A','Santa Clarita, CA 91321','91321','santa-clarita','23503',34.38,-118.55],
+ ['Simi Valley','3355 Cochran St, Suite 206','Simi Valley, CA 93063','93063','simi-valley','23501',34.28,-118.70],
+ ['Temecula','41593 Winchester Road, Suite 211','Temecula, CA 92590','92590','temecula','23507',33.52,-117.15],
+ ['Ventura','3383 Telegraph Road','Ventura, CA 93003','93003','ventura','23509',34.27,-119.23],
+ ['Whittier / La Mirada','9229 Colima Road','Whittier, CA 90605','90605','whittier','23513',33.94,-118.02]];
+// approximate centres of 3-digit ZIP areas in Southern California
+const ZIP3={900:[34.05,-118.25],901:[34.05,-118.25],902:[33.9,-118.2],903:[33.87,-118.33],904:[34.02,-118.47],905:[33.8,-118.32],906:[33.95,-118.05],907:[33.8,-118.18],908:[33.79,-118.15],910:[34.15,-118.13],911:[34.15,-118.13],912:[34.17,-118.28],913:[34.2,-118.6],914:[34.18,-118.45],915:[34.2,-118.35],916:[34.2,-118.45],917:[34.07,-117.92],918:[34.07,-117.85],919:[32.7,-117.1],920:[32.9,-117.05],921:[32.76,-117.15],922:[33.72,-116.35],923:[34.1,-117.3],924:[34.1,-117.3],925:[33.6,-117.2],926:[33.68,-117.8],927:[33.75,-117.87],928:[33.85,-117.92],930:[34.25,-119.1],931:[34.42,-119.7],932:[35.35,-119.0],933:[35.37,-119.02],934:[34.75,-120.3],935:[35.0,-118.2]};
+const DEFAULT=4; // Long Beach: campaign office from the brief
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pin='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+const miles=(a,b,c,d)=>{const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)/2*r),y=(c-a)*r;return Math.sqrt(x*x+y*y)*3959};
+const directions=o=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('Zak Dental '+o[1]+' '+o[2]);
+const rail=$('od-cards');
+let selected=DEFAULT,origin='known',expanded=false,visible=[],dist=null;
+
+/* initial state from the link */
+{const q=new URLSearchParams(location.search),h=location.hash.replace('#','');
+ const slug=q.get('office')||(h.startsWith('office-')?h.slice(7):'');
+ const i=offices.findIndex(o=>o[4]===slug);
+ if(i>=0){selected=i;origin='link'}
+ else if(q.get('location')==='unknown'||h==='find-office'){selected=null;origin='unknown'}}
+
+const PHOTOS=new Set(['agoura-hills','covina','downey','el-cajon','kearny-mesa','long-beach','north-park','santa-clarita','simi-valley','ventura','whittier']);
+const IMG=(document.querySelector('header img')||{src:''}).src.replace(/img\/logo\.svg.*$/,'img/offices/office-');
+function photo(theme='mint',size='card',i=null){if(i!==null&&PHOTOS.has(offices[i][4]))return `<div class="od-photo ${size==='thumb'?'thumb':''}"><img src="${IMG+offices[i][4].replace(/-/g,'_')}.jpg" alt="" loading="lazy"></div>`;const dark=theme==='dark',bgTop=dark?'#0c4b5a':'#9be0db',bgBottom=dark?'#002e3c':'#6cc8c1',line=dark?'#dff8f5':'#0a4b58',sun=dark?'#8ed8d2':'#ffffff',id='g'+(dark?'d':'l');return `<div class="od-photo ${dark?'dark':''} ${size==='thumb'?'thumb':''}"><svg viewBox="0 0 160 110" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${bgTop}"/><stop offset="100%" stop-color="${bgBottom}"/></linearGradient></defs><rect width="160" height="110" fill="url(#${id})"/><circle cx="118" cy="26" r="10" fill="${sun}" fill-opacity="${dark?'.24':'.55'}"/><path d="M0 76 C18 64 30 68 44 60 C58 52 72 48 92 54 C108 58 124 52 138 46 C146 43 153 42 160 43 V110 H0 Z" fill="${dark?'rgba(255,255,255,.08)':'rgba(255,255,255,.22)'}"/><path d="M0 77 C18 67 35 66 50 59 C65 52 82 50 98 55 C118 61 134 53 160 43" fill="none" stroke="${line}" stroke-width="2" stroke-linecap="round"/><path d="M18 70 h20 l6 -7 h17 l7 7 h16" fill="none" stroke="${line}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 63 v7 M57 63 v7" fill="none" stroke="${line}" stroke-width="2" stroke-linecap="round"/><path d="M96 66 h18 l5 -5 h10 l5 5 h8" fill="none" stroke="${line}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 61 v5 M126 61 v5" fill="none" stroke="${line}" stroke-width="2" stroke-linecap="round"/></svg></div>`}
+const mi=i=>dist?Math.round(miles(dist[0],dist[1],offices[i][6],offices[i][7])):null;
+const miText=i=>{const m=mi(i);return m==null?'':(m<1?'Under 1 mile away':`About ${m} mi away`)};
+function card(i){const o=offices[i];return `<article class="od-card">${photo(i%2?'dark':'mint','card',i)}<div class="od-pin">${pin}</div><h4>${esc(o[0])}</h4><p>${esc(o[1])}<br>${esc(o[2])}${dist?`<br><b>${miText(i)}</b>`:''}</p><button class="od-link" type="button" data-office="${i}">Choose this office<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(-45 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button></article>`}
+function zipForm(){return `<form id="od-form" novalidate><label for="od-zip" class="od-zip-label">Enter your ZIP code</label><div class="od-zip-form"><input class="od-zip" id="od-zip" name="zip" placeholder="e.g. 90807" inputmode="numeric" autocomplete="postal-code" maxlength="5" required aria-describedby="od-zip-message"><button class="od-btn primary" type="submit">Find offices<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></button></div></form>`}
+
+function findByZip(z){
+ if(!/^\d{5}$/.test(z)) return {err:'Enter a 5-digit ZIP code.'};
+ const exact=offices.findIndex(o=>o[3]===z);
+ const c=ZIP3[+z.slice(0,3)]||(exact>=0?[offices[exact][6],offices[exact][7]]:null);
+ if(!c) return {err:'We couldn’t place that ZIP code. Browse all offices below to choose one.',browse:true};
+ dist=c;
+ const near=exact>=0?exact:offices.map((o,i)=>i).sort((a,b)=>mi(a)-mi(b))[0];
+ return {i:near};
+}
+function renderFeature(){
+ const f=$('od-feature');
+ if(selected===null){
+  f.innerHTML=`<div class="od-status">${pin} Find a location</div><h3>Let’s find your dental home.</h3><p>Enter your ZIP code to find the office nearest you, or browse all our locations.</p>${zipForm()}<p class="od-feedback" id="od-zip-message" aria-live="polite"></p>`;
+  $('od-zip').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,5)});
+  $('od-form').addEventListener('submit',e=>{e.preventDefault();const r=findByZip($('od-zip').value.trim());
+   if(r.err){$('od-zip-message').textContent=r.err;$('od-zip').setAttribute('aria-invalid','true');if(r.browse)setExpanded(true);return}
+   choose(r.i,'zip')});
+  return;
+ }
+ const o=offices[selected];
+ const label={known:'Suggested office',link:'Your local office',zip:'Nearest office to your ZIP code',chosen:'Your selected office'}[origin]||'Your selected office';
+ f.innerHTML=`<div class="od-feature-layout"><div class="od-status">${pin} ${label}</div><h3>Zak Dental — ${esc(o[0])}</h3><div class="od-office-meta">${photo('dark','thumb',selected)}<div class="od-office-text"><address>${esc(o[1])}<br>${esc(o[2])}</address>${dist?`<p class="od-distance">${miText(selected)}</p>`:''}<p class="od-office-note">Over 30 years of care.</p></div></div><div class="od-actions"><a class="od-btn primary" id="od-book" href="${BOOK+OFFICE_IDS.indexOf(o[5])}">Book at ${esc(o[0])}<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(-45 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></a><a class="od-btn" href="${directions(o)}" target="_blank" rel="noopener noreferrer">Get directions<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(-45 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg></a></div><p class="od-search-small"><button class="od-link" type="button" id="od-change">Search another ZIP code</button></p></div>`;
+ $('od-change').onclick=()=>{selected=null;origin='unknown';dist=null;render();$('od-zip').focus()};
+}
+function updateRail(){const left=rail.scrollLeft,max=Math.max(0,rail.scrollWidth-rail.clientWidth);$('od-prev').disabled=left<2;$('od-next').disabled=left>=max-2;const rb=rail.getBoundingClientRect();const seen=[...rail.children].map((el,i)=>({i,r:el.getBoundingClientRect()})).filter(({r})=>r.right>rb.left+10&&r.left<rb.right-10);$('od-count').textContent=seen.length?`${seen[0].i+1}–${seen.at(-1).i+1} of ${visible.length} offices`:`${visible.length} offices`}
+function render(){
+ renderFeature();
+ visible=offices.map((_,i)=>i).filter(i=>i!==selected);
+ if(dist) visible.sort((a,b)=>mi(a)-mi(b));
+ $('od-rail-title').textContent=selected===null?'Browse our offices':dist?'Next nearest offices':'Explore other offices';
+ rail.innerHTML=visible.map(card).join('');
+ $('od-grid').innerHTML=(dist?offices.map((_,i)=>i).sort((a,b)=>mi(a)-mi(b)):offices.map((_,i)=>i)).map(card).join('');
+ rail.scrollLeft=0;requestAnimationFrame(updateRail);
+}
+function choose(i,from='chosen'){selected=i;origin=from;render();$('od-live').textContent='Selected Zak Dental — '+offices[i][0]+'.';$('od-feature').scrollIntoView({block:'nearest',behavior:'auto'});$('od-book').focus({preventScroll:true})}
+let dirAnim=null;
+function setExpanded(v,keep){
+ const d=$('od-directory'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ expanded=v;$('od-all').setAttribute('aria-expanded',String(v));$('od-all').innerHTML=v?'Show fewer offices<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(-90 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg>':'See all 13 offices<svg class="go" viewBox="0 0 24 24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.75" stroke-linecap="butt" stroke-linejoin="miter" transform="rotate(90 12 12)"><path d="M3 12H21M14 5L21 12L14 19"/></g></svg>';
+ if(dirAnim){dirAnim.cancel();dirAnim=null}
+ /* keep: an element whose place on screen must not move while the list folds away (bottom Show less) */
+ const k=keep&&keep.getBoundingClientRect().top;
+ const hold=()=>{if(keep){const dy=keep.getBoundingClientRect().top-k;if(Math.abs(dy)>.5)window.scrollBy({top:dy,behavior:'instant'})}};
+ if(still){d.hidden=!v;hold();return}
+ document.documentElement.style.overflowAnchor='none';document.body.style.overflowAnchor='none';
+ if(v){d.hidden=false;const h=d.scrollHeight;d.style.overflow='hidden';
+  dirAnim=d.animate([{height:'0px',opacity:0},{height:h+'px',opacity:1}],{duration:380,easing:'cubic-bezier(.22,.61,.36,1)'});
+ }else{const h=d.offsetHeight;d.style.overflow='hidden';
+  dirAnim=d.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],{duration:420,easing:'cubic-bezier(.4,0,.2,1)'});}
+ let raf;const tick=()=>{hold();raf=requestAnimationFrame(tick)};if(keep)tick();
+ const a=dirAnim;a.onfinish=a.oncancel=()=>{cancelAnimationFrame(raf);if(a.playState==='finished'){if(!v)d.hidden=true;hold()}d.style.overflow='';document.documentElement.style.overflowAnchor='';document.body.style.overflowAnchor='';if(dirAnim===a)dirAnim=null};
+}
+$('od-all').onclick=()=>setExpanded(!expanded);
+$('od-close').onclick=()=>{setExpanded(false);$('od-all').focus()};
+/* bottom 'Show less': collapse and bring the visitor back to the office section, not to a blank spot */
+/* bottom 'Show less': the list folds away above while 'Compare the approach' stays where it is, then takes focus */
+$('od-close-end').onclick=()=>{const next=document.getElementById('reviews-title');setExpanded(false,next.closest('section'));next.setAttribute('tabindex','-1');next.focus({preventScroll:true})};
+$('office').addEventListener('click',e=>{const b=e.target.closest('[data-office]');if(b){choose(Number(b.dataset.office));if(expanded)setExpanded(false)}});
+rail.addEventListener('scroll',updateRail,{passive:true});
+addEventListener('resize',updateRail);
+const step=()=>(rail.children[0]?.getBoundingClientRect().width||186)+14;
+const smooth=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+$('od-prev').onclick=()=>rail.scrollBy({left:-step(),behavior:smooth});
+$('od-next').onclick=()=>rail.scrollBy({left:step(),behavior:smooth});
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();$('od-next').click()}if(e.key==='ArrowLeft'){e.preventDefault();$('od-prev').click()}});
+addEventListener('hashchange',()=>{const h=location.hash.replace('#','');const i=offices.findIndex(o=>'office-'+o[4]===h);if(i>=0){dist=null;choose(i,'link')}else if(h==='find-office'){selected=null;origin='unknown';dist=null;render()}});
+render();
+if(/^#(office-|find-office)/.test(location.hash))requestAnimationFrame(()=>$('office').scrollIntoView({block:'start'}));
+})();
+
+
+</script>
+</body>
+</html>
